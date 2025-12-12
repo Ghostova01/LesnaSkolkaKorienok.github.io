@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="sk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesná škôlka Korienok</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <div style="display: flex; align-items: center; gap: 15px;">
+            <img src="logo.png" alt="Logo" width="80px" height="80px"/>
+            <h1>Lesná škôlka Korienok</h1>
+        </div>
+          <nav>
+            <ul>
+                <li><a href="#about">O škôlke</a></li>
+                <li><a href="#classes">Triedy</a></li>
+                <li><a href="#info">Informácie</a></li>
+                <li><a href="#contact">Kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <h2>Miesto kde rastú deti spolu s prírodou</h2>
+        <p>Tichá, bezpečná štvrť • Zdravé jedlá • Priateľská atmosféra</p>
+        <button onclick="scrollToSection('contact')">Pridať dieťa</button>
+    </section>
+
+    <section id="about">
+        <h2>O škôlke</h2>
+        <p>
+            Lesná škôlka Korienok je určená pre deti od 3 do 6 rokov, 
+            nachádza sa na adrese <strong>Kalinčiaková 2011/46, 95501 Topoľčany</strong>
+            v tichej, bezpečnej štvrti obklopenej zeleňou. (Ide o Projekt do školy!)
+        </p>
+    </section>
+
+    <section id="classes">
+        <h2>Naše triedy</h2>
+        <div class="class-cards">
+
+            <div class="card">
+                <h3>Semienka (3-4 roční)</h3>
+                <p>Najmenší objavujú svet prírody hravou formou.</p>
+            </div>
+
+            <div class="card">
+                <h3>Stromčeky (4-5 roční)</h3>
+                <p>Učíme sa sebaobsluhe, poznávaniu prírody a spolupráci.</p>
+            </div>
+
+            <div class="card">
+                <h3>Lesníci (5-6 roční)</h3>
+                <p>Príprava na školu, projekty, pohyb a tvorivé učenie.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="info">
+        <h2>Prevádzka a cena</h2>
+        <ul class="info-list">
+            <li><strong>Otvorené:</strong> 6:15 – 17:00</li>
+            <li><strong>Zdravé domáce jedlá</strong> každý deň</li>
+            <li><strong>Cena:</strong> 240 € / dieťa / mesiac</li>
+        </ul>
+    </section>
+
+    <section id="contact">
+        <h2>Kontakt</h2>
+        <p>Máte záujem alebo otázku? Skontaktujte sa s nami!</p>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Meno rodiča" required>
+            <input type="email" id="email" placeholder="E-mail" required>
+            <textarea id="message" placeholder="Vaša správa" required></textarea>
+            <button type="submit">Odoslať</button>
+        </form>
+
+        <p id="formResponse" class="hidden">Ďakujeme! Ozveme sa vám čo najskôr.</p>
+    </section>
+
+    <footer>
+        <div class="info">
+          <p>© 2025 Lesná škôlka Korienok</p>
+          <p>tel: 123456789</p>
+          <p>mail: lesnaskolka@korienok.sk</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
